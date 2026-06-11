@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ParallelSiteSearchTest": {
+      "commandName": "Project",
+      "commandLineArgs": "1c074e89-8be7-4169-8000-50c1d5934f58\r\ne81d24e8-db94-438f-bd55-660d61291ee2\r\nabcdef\r\nhttps://neutrinosunsethotmail.sharepoint.com/sites/SPO-TMG-TT-Underwriting_Dev-Spoke-01\r\nhttps://neutrinosunsethotmail.sharepoint.com/sites/SPO-TMG-TT-Underwriting_Dev-Spoke-02"
+    }
+  }
+}
